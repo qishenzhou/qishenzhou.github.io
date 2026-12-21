@@ -1,0 +1,45 @@
+name: Refresh Google Scholar
+on:
+  schedule:
+    - cron: '43 3 * * 1' # Monday, 11:43 China time
+  # Run after the BibTeX-triggered job to avoid simultaneous writes to main.
+  workflow_run:
+    workflows: ["Refresh collaboration data"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+concurrency: scholar-data
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'push')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Read public Scholar metrics
+        run: node scripts/update-scholar.mjs
+      - name: Publish only changed Scholar data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file=data/scholar.json
+          if git diff --quiet HEAD -- "$file"; then
+            echo 'Google Scholar metrics are unchanged.'
+            exit 0
+          fi
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$file" \
+            -f branch=main -f message="Refresh Google Scholar citation metrics" \
+            -f sha="$(git rev-parse "HEAD:$file")" -f content="$(base64 -w0 "$file")" \
+            --jq .commit.html_url
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
