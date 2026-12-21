@@ -1,0 +1,55 @@
+name: Refresh research fingerprint
+on:
+  schedule:
+    - cron: '3 4 * * 1' # Monday, 12:03 China time
+  # BibTeX push -> collaboration data -> Scholar -> fingerprint.
+  # A failure in a preceding data source should not block this refresh.
+  workflow_run:
+    workflows: ["Refresh Google Scholar"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+concurrency: fingerprint-data
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'workflow_run')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: scripts/fingerprint-requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/research-fingerprint
+          key: minilm-l6-v2-913d7300
+      - run: python -m pip install -r scripts/fingerprint-requirements.txt
+      - name: Compute weighted topics from OpenAlex
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/update_fingerprint.py
+      - name: Publish only changed fingerprint data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file=data/fingerprint.json
+          if git diff --quiet HEAD -- "$file"; then
+            echo 'Research fingerprint is unchanged.'
+            exit 0
+          fi
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$(git rev-parse HEAD)"
+          base64 -w0 "$file" | gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$file" \
+            -f branch=main -f message="Refresh research fingerprint from OpenAlex" \
+            -f sha="$(git rev-parse "HEAD:$file")" -F content=@- --jq .commit.html_url
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

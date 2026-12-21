@@ -1,0 +1,434 @@
+{
+  "topics": [
+    {
+      "id": "traffic-forecasting",
+      "en": "Traffic Prediction",
+      "zh": "交通预测",
+      "area": {
+        "en": "Transportation Engineering",
+        "zh": "交通运输工程"
+      },
+      "share": 100.0,
+      "keywords": [
+        "short-term-traffic-forecasting",
+        "traffic-flow-prediction",
+        "traffic-forecasting",
+        "traffic-speed-prediction",
+        "traffic-state-prediction"
+      ],
+      "dois": [
+        "10.1016/j.commtr.2025.100174",
+        "10.1016/j.trc.2025.105080",
+        "10.1061/9780784484265.066"
+      ]
+    },
+    {
+      "id": "signalized-intersections",
+      "en": "Signalized Intersections",
+      "zh": "信号交叉口",
+      "area": {
+        "en": "Transportation Engineering",
+        "zh": "交通运输工程"
+      },
+      "share": 82.3,
+      "keywords": [
+        "signalized-intersections"
+      ],
+      "dois": [
+        "10.1109/itsc60802.2025.11423584",
+        "10.1109/mt-its49943.2021.9529337",
+        "10.1109/tits.2022.3173515"
+      ]
+    },
+    {
+      "id": "eco-driving",
+      "en": "Eco-Driving",
+      "zh": "生态驾驶",
+      "area": {
+        "en": "Transportation Engineering",
+        "zh": "交通运输工程"
+      },
+      "share": 67.6,
+      "keywords": [
+        "eco-driving"
+      ],
+      "dois": [
+        "10.1016/j.trc.2023.104320",
+        "10.1109/itsc60802.2025.11423584"
+      ]
+    },
+    {
+      "id": "connected-and-automated-vehicles",
+      "en": "Connected & Automated Vehicles",
+      "zh": "智能网联汽车",
+      "area": {
+        "en": "Transportation Engineering",
+        "zh": "交通运输工程"
+      },
+      "share": 65.9,
+      "keywords": [
+        "connected-and-automated-vehicles",
+        "connected-and-autonomous-vehicles"
+      ],
+      "dois": [
+        "10.1016/j.trc.2023.104320",
+        "10.1109/itsc60802.2025.11423584"
+      ]
+    },
+    {
+      "id": "mixed-traffic-flow",
+      "en": "Mixed Traffic",
+      "zh": "混合交通流",
+      "area": {
+        "en": "Transportation Engineering",
+        "zh": "交通运输工程"
+      },
+      "share": 64.6,
+      "keywords": [
+        "mixed-traffic-flow"
+      ],
+      "dois": [
+        "10.1016/j.physa.2026.131942",
+        "10.1016/j.trc.2023.104320"
+      ]
+    },
+    {
+      "id": "large-language-models",
+      "en": "Large Language Models",
+      "zh": "大语言模型",
+      "area": {
+        "en": "Computer Science",
+        "zh": "计算机科学"
+      },
+      "share": 62.5,
+      "keywords": [
+        "large-language-models"
+      ],
+      "dois": [
+        "10.1016/j.ait.2026.100059",
+        "10.1109/mis.2026.3698336"
+      ]
+    },
+    {
+      "id": "sparse-sensor-data",
+      "en": "Sparse Sensor Data",
+      "zh": "稀疏传感器数据",
+      "area": {
+        "en": "Engineering",
+        "zh": "工程学"
+      },
+      "share": 44.3,
+      "keywords": [
+        "sparse-sensor-data"
+      ],
+      "dois": [
+        "10.1109/tits.2025.3610911"
+      ]
+    },
+    {
+      "id": "highway-traffic",
+      "en": "Highway Traffic",
+      "zh": "高速公路交通",
+      "area": {
+        "en": "Transportation Engineering",
+        "zh": "交通运输工程"
+      },
+      "share": 37.5,
+      "keywords": [
+        "highway-traffic"
+      ],
+      "dois": [
+        "10.1109/tits.2025.3610911"
+      ]
+    },
+    {
+      "id": "graph-autoencoder",
+      "en": "Graph Autoencoders",
+      "zh": "图自编码器",
+      "area": {
+        "en": "Computer Science",
+        "zh": "计算机科学"
+      },
+      "share": 37.2,
+      "keywords": [
+        "graph-autoencoder"
+      ],
+      "dois": [
+        "10.1109/tits.2025.3610911"
+      ]
+    },
+    {
+      "id": "2024-noto-peninsula-earthquake",
+      "en": "2024 Noto Earthquake",
+      "zh": "2024 年能登半岛地震",
+      "area": {
+        "en": "Earth Sciences",
+        "zh": "地球科学"
+      },
+      "share": 36.6,
+      "keywords": [
+        "2024-noto-peninsula-earthquake"
+      ],
+      "dois": [
+        "10.1145/3849738.3858664"
+      ]
+    },
+    {
+      "id": "bias-audits",
+      "en": "Bias Auditing",
+      "zh": "偏见审计",
+      "area": {
+        "en": "Computer Science",
+        "zh": "计算机科学"
+      },
+      "share": 36.0,
+      "keywords": [
+        "bias-audits"
+      ],
+      "dois": [
+        "10.1109/mis.2026.3698336"
+      ]
+    },
+    {
+      "id": "low-speed-traffic",
+      "en": "Low-Speed Traffic",
+      "zh": "低速交通流",
+      "area": {
+        "en": "Transportation Engineering",
+        "zh": "交通运输工程"
+      },
+      "share": 35.5,
+      "keywords": [
+        "low-speed-traffic"
+      ],
+      "dois": [
+        "10.1016/j.commtr.2025.100174"
+      ]
+    },
+    {
+      "id": "logistics-optimization",
+      "en": "Logistics Optimization",
+      "zh": "物流优化",
+      "area": {
+        "en": "Operations Research",
+        "zh": "运筹学"
+      },
+      "share": 34.9,
+      "keywords": [
+        "logistics-optimization"
+      ],
+      "dois": [
+        "10.1016/j.ait.2026.100059"
+      ]
+    },
+    {
+      "id": "optimization-modeling",
+      "en": "Optimization Modeling",
+      "zh": "优化建模",
+      "area": {
+        "en": "Operations Research",
+        "zh": "运筹学"
+      },
+      "share": 33.4,
+      "keywords": [
+        "optimization-modeling"
+      ],
+      "dois": [
+        "10.1016/j.ait.2026.100059"
+      ]
+    },
+    {
+      "id": "multi-source-data-fusion",
+      "en": "Multi-Source Data Fusion",
+      "zh": "多源数据融合",
+      "area": {
+        "en": "Computer Science",
+        "zh": "计算机科学"
+      },
+      "share": 30.4,
+      "keywords": [
+        "multi-source-data-fusion"
+      ],
+      "dois": [
+        "10.1016/j.trc.2026.106083"
+      ]
+    },
+    {
+      "id": "multi-agent-deep-reinforcement-learning",
+      "en": "Multi-Agent Deep Reinforcement Learning",
+      "zh": "多智能体深度强化学习",
+      "area": {
+        "en": "Computer Science",
+        "zh": "计算机科学"
+      },
+      "share": 30.2,
+      "keywords": [
+        "multi-agent-deep-reinforcement-learning"
+      ],
+      "dois": [
+        "10.1109/tits.2024.3352730"
+      ]
+    },
+    {
+      "id": "car-following",
+      "en": "Car Following",
+      "zh": "跟驰行为",
+      "area": {
+        "en": "Transportation Engineering",
+        "zh": "交通运输工程"
+      },
+      "share": 27.0,
+      "keywords": [
+        "car-following",
+        "following-vehicle"
+      ],
+      "dois": [
+        "10.1016/j.physa.2026.131942"
+      ]
+    },
+    {
+      "id": "memory-kernel",
+      "en": "Memory Kernels",
+      "zh": "记忆核",
+      "area": {
+        "en": "Mathematics",
+        "zh": "数学"
+      },
+      "share": 26.9,
+      "keywords": [
+        "memory-kernel"
+      ],
+      "dois": [
+        "10.1016/j.physa.2026.131942"
+      ]
+    },
+    {
+      "id": "career-recommendation",
+      "en": "Career Recommendation",
+      "zh": "职业推荐",
+      "area": {
+        "en": "Computer Science",
+        "zh": "计算机科学"
+      },
+      "share": 21.9,
+      "keywords": [
+        "career-recommendation"
+      ],
+      "dois": [
+        "10.1109/mis.2026.3698336"
+      ]
+    },
+    {
+      "id": "autonomous-vehicles",
+      "en": "Autonomous Vehicles",
+      "zh": "自动驾驶汽车",
+      "area": {
+        "en": "Transportation Engineering",
+        "zh": "交通运输工程"
+      },
+      "share": 21.7,
+      "keywords": [
+        "autonomous-vehicles"
+      ],
+      "dois": [
+        "10.1109/itsc55140.2022.9921849"
+      ]
+    },
+    {
+      "id": "post-earthquake-recovery",
+      "en": "Post-Earthquake Recovery",
+      "zh": "震后恢复",
+      "area": {
+        "en": "Engineering",
+        "zh": "工程学"
+      },
+      "share": 20.9,
+      "keywords": [
+        "post-earthquake-recovery"
+      ],
+      "dois": [
+        "10.1145/3849738.3858664"
+      ]
+    },
+    {
+      "id": "extended-kalman-filter",
+      "en": "Extended Kalman Filter",
+      "zh": "扩展卡尔曼滤波",
+      "area": {
+        "en": "Engineering",
+        "zh": "工程学"
+      },
+      "share": 20.9,
+      "keywords": [
+        "extended-kalman-filter"
+      ],
+      "dois": [
+        "10.1109/tits.2022.3173515"
+      ]
+    },
+    {
+      "id": "transfer-learning",
+      "en": "Transfer Learning",
+      "zh": "迁移学习",
+      "area": {
+        "en": "Computer Science",
+        "zh": "计算机科学"
+      },
+      "share": 18.2,
+      "keywords": [
+        "transfer-learning"
+      ],
+      "dois": [
+        "10.1061/9780784484265.066"
+      ]
+    },
+    {
+      "id": "real-time-traffic-estimation",
+      "en": "Real-Time Traffic Estimation",
+      "zh": "实时交通状态估计",
+      "area": {
+        "en": "Transportation Engineering",
+        "zh": "交通运输工程"
+      },
+      "share": 17.9,
+      "keywords": [
+        "real-time-traffic-estimation"
+      ],
+      "dois": [
+        "10.1109/tits.2022.3173515"
+      ]
+    },
+    {
+      "id": "emission-estimation",
+      "en": "Emission Estimation",
+      "zh": "排放估计",
+      "area": {
+        "en": "Environmental Science",
+        "zh": "环境科学"
+      },
+      "share": 16.0,
+      "keywords": [
+        "emission-estimation"
+      ],
+      "dois": [
+        "10.1109/itsc60802.2025.11423015"
+      ]
+    },
+    {
+      "id": "domain-adaptation",
+      "en": "Domain Adaptation",
+      "zh": "域适应",
+      "area": {
+        "en": "Computer Science",
+        "zh": "计算机科学"
+      },
+      "share": 13.1,
+      "keywords": [
+        "domain-adaptation"
+      ],
+      "dois": [
+        "10.1061/9780784484265.066"
+      ]
+    }
+  ]
+}
