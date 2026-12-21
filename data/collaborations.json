@@ -1,0 +1,360 @@
+{
+  "institutions": {
+    "I116953780": {
+      "name": "Tongji University",
+      "city": "Shanghai",
+      "lat": 31.222219467163086,
+      "lon": 121.45806121826172
+    },
+    "I117965899": {
+      "name": "University of Hawaiʻi at Mānoa",
+      "city": "Honolulu",
+      "lat": 21.30694,
+      "lon": -157.85833
+    },
+    "I129604602": {
+      "name": "The University of Sydney",
+      "city": "Sydney",
+      "lat": -33.86785,
+      "lon": 151.20732
+    },
+    "I157725225": {
+      "name": "University of Illinois Urbana-Champaign",
+      "city": "Urbana",
+      "lat": 40.11059,
+      "lon": -88.20727
+    },
+    "I168719708": {
+      "name": "City University of Hong Kong",
+      "city": "Hong Kong",
+      "lat": 22.27832,
+      "lon": 114.17469
+    },
+    "I194450716": {
+      "name": "Jilin University",
+      "city": "Changchun",
+      "lat": 43.88,
+      "lon": 125.32278
+    },
+    "I205783295": {
+      "name": "Cornell University",
+      "city": "Ithaca",
+      "lat": 42.44063,
+      "lon": -76.49661
+    },
+    "I21193070": {
+      "name": "Beijing Jiaotong University",
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lon": 116.39723
+    },
+    "I241749": {
+      "name": "University of Cambridge",
+      "city": "Cambridge",
+      "lat": 52.2,
+      "lon": 0.11667
+    },
+    "I33213144": {
+      "name": "University of Florida",
+      "city": "Gainesville",
+      "lat": 29.65163,
+      "lon": -82.32483
+    },
+    "I35440088": {
+      "name": "ETH Zurich",
+      "city": "Zurich",
+      "lat": 47.36667,
+      "lon": 8.55
+    },
+    "I4210167254": {
+      "name": "Singapore-MIT Alliance for Research and Technology",
+      "city": "Singapore",
+      "lat": 1.3038949966430664,
+      "lon": 103.77373504638672
+    },
+    "I4400573310": {
+      "name": "Hangzhou City University",
+      "city": "Hangzhou",
+      "lat": 30.293649673461914,
+      "lon": 120.16142272949219
+    },
+    "I4405261073": {
+      "name": "Cornell Tech",
+      "city": "New York",
+      "lat": 40.71427,
+      "lon": -74.00597
+    },
+    "I4405263171": {
+      "name": "City University of Hong Kong (Dongguan)",
+      "city": "Dongguan",
+      "lat": 23.01797,
+      "lon": 113.74866
+    },
+    "I45928872": {
+      "name": "Alibaba Group (China)",
+      "city": "Hangzhou",
+      "lat": 30.29365,
+      "lon": 120.16142
+    },
+    "I47508984": {
+      "name": "Imperial College London",
+      "city": "London",
+      "lat": 51.50853,
+      "lon": -0.12574
+    },
+    "I63966007": {
+      "name": "Massachusetts Institute of Technology",
+      "city": "Cambridge",
+      "lat": 42.3751,
+      "lon": -71.10561
+    },
+    "I76130692": {
+      "name": "Zhejiang University",
+      "city": "Hangzhou",
+      "lat": 30.29365,
+      "lon": 120.16142
+    },
+    "I78577930": {
+      "name": "Columbia University",
+      "city": "New York",
+      "lat": 40.71427,
+      "lon": -74.00597
+    },
+    "I82880672": {
+      "name": "Beihang University",
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lon": 116.39723
+    },
+    "I95457486": {
+      "name": "University of California, Berkeley",
+      "city": "Berkeley",
+      "lat": 37.87159,
+      "lon": -122.27275
+    },
+    "I9927081": {
+      "name": "Aalto University",
+      "city": "Espoo",
+      "lat": 60.2052,
+      "lon": 24.6522
+    }
+  },
+  "works": {
+    "10.1016/j.ait.2026.100059": {
+      "I4210167254": [
+        "Junyi Li"
+      ],
+      "I47508984": [
+        "Panagiotis Angeloudis"
+      ],
+      "I76130692": [
+        "Beinuo Yang",
+        "Simon Hu"
+      ]
+    },
+    "10.1016/j.commtr.2025.100174": {
+      "I168719708": [
+        "Jianping Wang"
+      ],
+      "I35440088": [
+        "Anastasios Kouvelas",
+        "Michail A. Makridis",
+        "Yifan Zhang"
+      ],
+      "I4405263171": [
+        "Yifan Zhang"
+      ]
+    },
+    "10.1016/j.physa.2026.131942": {
+      "I117965899": [
+        "Xiaofeng Li"
+      ],
+      "I194450716": [
+        "Dian Jing",
+        "Qinzheng Wang",
+        "Yiming Bie"
+      ]
+    },
+    "10.1016/j.trc.2023.104320": {
+      "I116953780": [
+        "Jia Hu"
+      ],
+      "I76130692": [
+        "Bin Zhou",
+        "Simon Hu",
+        "Yibing Wang"
+      ],
+      "I82880672": [
+        "Guangquan Lu"
+      ],
+      "I9927081": [
+        "Claudio Roncoli"
+      ]
+    },
+    "10.1016/j.trc.2025.105080": {
+      "I35440088": [
+        "Anastasios Kouvelas",
+        "Michail A. Makridis",
+        "Yifan Zhang"
+      ],
+      "I4405263171": [
+        "Yifan Zhang"
+      ],
+      "I76130692": [
+        "Simon Hu",
+        "Yibing Wang"
+      ]
+    },
+    "10.1016/j.trc.2026.106083": {
+      "I35440088": [
+        "Anastasios Kouvelas",
+        "Michail A. Makridis"
+      ],
+      "I4405263171": [
+        "Yifan Zhang"
+      ],
+      "I76130692": [
+        "Simon Hu",
+        "Yibing Wang"
+      ]
+    },
+    "10.1061/9780784484265.066": {
+      "I76130692": [
+        "Junyi Li",
+        "Kaihang Zhang",
+        "Simon Hu"
+      ],
+      "I95457486": [
+        "Junyi Li",
+        "Kaihang Zhang",
+        "Simon Hu"
+      ]
+    },
+    "10.1109/itsc55140.2022.9921849": {
+      "I129604602": [
+        "Jun Li",
+        "Jyotirmoyee Bhattacharjya",
+        "Michael G.H. Bell"
+      ],
+      "I21193070": [
+        "Zhuge Tao"
+      ],
+      "I76130692": [
+        "Anke Ye",
+        "Shenglin Ben",
+        "Simon Hu",
+        "Xiqun Chen",
+        "Yu Zhang"
+      ],
+      "I78577930": [
+        "Yu Zhang"
+      ]
+    },
+    "10.1109/itsc60802.2025.11423015": {
+      "I4400573310": [
+        "Zhengyi Cai"
+      ],
+      "I76130692": [
+        "Hongjun Liu",
+        "Hongxu Chen",
+        "Simon Hu",
+        "Zheng Zhu",
+        "Zhengyi Cai"
+      ]
+    },
+    "10.1109/itsc60802.2025.11423584": {
+      "I241749": [
+        "Xiaoxiang Na"
+      ],
+      "I76130692": [
+        "Dongfang Ma",
+        "Sheng Jin",
+        "Simon Hu",
+        "Zhuang Ming"
+      ]
+    },
+    "10.1109/mis.2026.3698336": {
+      "I205783295": [
+        "Frank Pasquale"
+      ],
+      "I33213144": [
+        "Shenhao Wang"
+      ],
+      "I4210167254": [
+        "Baoshen Guo",
+        "Junyi Li"
+      ],
+      "I4405261073": [
+        "Frank Pasquale"
+      ],
+      "I63966007": [
+        "Jinhua Zhao"
+      ]
+    },
+    "10.1109/mt-its49943.2021.9529337": {
+      "I76130692": [
+        "Kaihang Zhang",
+        "Lihui Zhang",
+        "Simon Hu",
+        "Yibing Wang"
+      ],
+      "I9927081": [
+        "Claudio Roncoli",
+        "Roozbeh Mohammadi",
+        "Weiming Zhao"
+      ]
+    },
+    "10.1109/tits.2022.3173515": {
+      "I157725225": [
+        "Lewis Lehe"
+      ],
+      "I45928872": [
+        "Junyi Li",
+        "Simon Hu"
+      ],
+      "I76130692": [
+        "Junyi Li",
+        "Lihui Zhang",
+        "Simon Hu",
+        "Yibing Wang"
+      ],
+      "I9927081": [
+        "Claudio Roncoli"
+      ]
+    },
+    "10.1109/tits.2024.3352730": {
+      "I76130692": [
+        "Bin Zhou",
+        "Der-Horng Lee",
+        "Dongfang Ma",
+        "Sheng Jin",
+        "Simon Hu"
+      ]
+    },
+    "10.1109/tits.2025.3610911": {
+      "I35440088": [
+        "Anastasios Kouvelas",
+        "Michail A. Makridis"
+      ],
+      "I4405263171": [
+        "Yifan Zhang"
+      ],
+      "I76130692": [
+        "Simon Hu",
+        "Yibing Wang"
+      ]
+    },
+    "10.1145/3849738.3858664": {
+      "I194450716": [
+        "Qinzhen Wang",
+        "Yiming Bie"
+      ],
+      "I241749": [
+        "Jianghan Hu"
+      ],
+      "I76130692": [
+        "Haolei Du"
+      ]
+    }
+  }
+}

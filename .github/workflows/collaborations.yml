@@ -1,0 +1,50 @@
+name: Refresh collaboration data
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/papers_eng.bib
+      - data/papers_cn.bib
+  schedule:
+    - cron: '23 3 * * 1' # Mondays at 11:23 in China
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: collaboration-data
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Refresh affiliations by DOI
+        run: node scripts/update-collaborations.mjs
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      - name: Commit only the changed JSON and request a Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file=data/collaborations.json
+          if git diff --quiet HEAD -- "$file"; then
+            echo 'Collaboration data is unchanged.'
+            exit 0
+          fi
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$(git rev-parse HEAD)"
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$file" \
+            -f branch=main -f message="Update collaboration data from OpenAlex" \
+            -f sha="$(git rev-parse "HEAD:$file")" -f content="$(base64 -w0 "$file")" \
+            --jq .commit.html_url
+          # Commits made with GITHUB_TOKEN do not trigger branch Pages builds.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
