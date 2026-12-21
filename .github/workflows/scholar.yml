@@ -27,7 +27,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Read public Scholar metrics
+      - name: Read Scholar metrics via SerpApi
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: node scripts/update-scholar.mjs
       - name: Publish only changed Scholar data
         env:
