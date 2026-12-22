@@ -14,6 +14,13 @@
       org: '吉林大学交通学院｜交通信息工程及控制系',
       contact: '联系方式',
       research_title: '研究成果',
+      fingerprint: '研究指纹',
+      collaborations: '近五年科研合作',
+      explore: '查看论文合著网络',
+      map: '合作地图',
+      back_map: '← 返回合作地图',
+      network: '合著网络',
+      clear_filter: '清除筛选',
       activities_title: '学术活动',
       projects_title: '研究项目',
       tab_papers: '代表工作',
@@ -75,6 +82,13 @@
       org: 'School of Transportation, Jilin University | Department of Traffic Information Engineering and Control',
       contact: 'Contact',
       research_title: 'Research',
+      fingerprint: 'Fingerprint',
+      collaborations: 'Collaborations from the last five years',
+      explore: 'Explore network further',
+      map: 'Geographic Map',
+      back_map: '← Back to map',
+      network: 'Co-author Network',
+      clear_filter: 'Clear filter',
       activities_title: 'Academic Activities',
       projects_title: 'Projects',
       tab_papers: 'Featured Works',
@@ -127,6 +141,8 @@
     },
   };
 
+  var updateOverview;
+  var paperFilter;
   var paperDetails = [];
   var paperBibtex = [];
   var paperLinks = [];
@@ -455,6 +471,7 @@
           title_zh: stripBibtexBraces(cf.title || f.title),
           title_en: stripBibtexBraces(f.title),
           author: (f.author || '').trim(),
+          keywords: f.keywords || '',
           corres: (f.corres || '').trim(),
           venue: stripBibtexBraces((f.journal || f.booktitle || '').trim()),
           volume: (f.volume || '').toString().trim(),
@@ -485,6 +502,21 @@
     var journalListEl = document.getElementById('journal-list');
     var conferenceListEl = document.getElementById('conference-list');
     if (!listEl && !journalListEl && !conferenceListEl) return;
+    if (paperFilter) {
+      document.getElementById('paper-filter').hidden = false;
+      var params = new URLSearchParams(location.search);
+      if (params.has('institution') && !params.has('topic')) {
+        var backMap = document.getElementById('back-map');
+        backMap.href = 'index.html?' + params + '#map';
+        backMap.hidden = false;
+      }
+      document.querySelector('.research-tabs').hidden = true;
+      listEl.className = 'citation-list';
+      paperFilter.papers.forEach(function (p) {
+        listEl.appendChild(renderCiteItem(p, paperDetails.indexOf(p)));
+      });
+      return;
+    }
     if (listEl) {
       var lang = typeof currentLang !== 'undefined' ? currentLang : 'zh';
       var zhVis = lang === 'zh' ? '' : ' hidden';
@@ -1000,6 +1032,11 @@
 
   function setLang(lang) {
     currentLang = lang;
+    if (updateOverview) updateOverview(lang);
+    if (paperFilter) {
+      document.getElementById('filter-label').textContent = paperFilter[lang] + ' · ' +
+        (lang === 'zh' ? paperFilter.papers.length + ' 篇论文' : paperFilter.papers.length + (paperFilter.papers.length === 1 ? ' paper' : ' papers'));
+    }
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     if (typeof localStorage !== 'undefined') localStorage.setItem('site-lang', lang);
 
@@ -1413,7 +1450,13 @@
   var path = (window.location.pathname || '').split('/').pop() || '';
 
   if (path === 'research.html') {
-    Promise.all([loadPapers(), loadResources()]).then(function () {
+    Promise.all([loadPapers(), loadResources()]).then(async function () {
+      if (location.search) {
+        try {
+          var overview = await import('./overview.mjs?v=control-1');
+          paperFilter = await overview.filterPapers(paperDetails, new URLSearchParams(location.search));
+        } catch (error) { console.warn(error); }
+      }
       renderResearchPapers();
       applyPaperLinks();
       applyCitePending();
@@ -1441,13 +1484,16 @@
       renderGalleryGrid();
     });
   } else {
-    /* 首页：全屏分屏 + 拉到底阻尼再拉切换下一块 */
-    if (document.body) document.body.classList.add('home-snap-mode');
     loadAboutMe().then(function () {
       renderAboutMe();
       renderNewsTimeline();
       setLang(currentLang);
     });
-    setupHomePullForMore();
+    if (document.getElementById('fingerprint')) {
+      Promise.all([loadPapers(), import('./overview.mjs?v=control-1')]).then(function (results) {
+        updateOverview = results[1].createOverview(paperDetails);
+        updateOverview(currentLang);
+      }).catch(function (error) { console.warn(error); });
+    }
   }
 })();

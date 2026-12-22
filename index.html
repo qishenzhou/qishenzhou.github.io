@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.loli.net" />
   <link rel="preconnect" href="https://gstatic.loli.net" crossorigin />
   <link href="https://fonts.loli.net/css2?family=Noto+Serif+SC:wght@400;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=map-plain-1" />
 </head>
 <body>
   <header class="site-header">
@@ -74,11 +74,83 @@
                 <h3 class="about-me-subtitle" data-i18n="about_me_interests">Research interests</h3>
                 <p class="lang-zh" id="about-interests-zh"></p>
                 <p class="lang-en hidden" id="about-interests-en"></p>
+                <section id="scholar-stats" hidden>
+                  <a id="scholar-profile" target="_blank" rel="noopener noreferrer"><dl></dl></a>
+                  <div class="scholar-years" role="group">
+                    <span></span>
+                    <div class="scholar-bars"></div>
+                    <span></span>
+                  </div>
+                </section>
               </div>
             </div>
           </div>
         </div>
       </div>
+    </section>
+
+    <section id="fingerprint" class="overview" hidden>
+      <div class="container">
+        <h2 id="fingerprint-title">
+          <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M10 3C20 0 25 3 29 12M8 29C19 32 29 19 23 10C17 2 4 7 3 17C2 27 14 28 18 21C23 12 13 7 9 14C5 21 13 24 15 18C16 15 13 14 12 17"/>
+          </svg>
+          <span data-i18n="fingerprint">Fingerprint</span>
+        </h2>
+        <div class="topic-grid" id="topic-grid"></div>
+        <button type="button" id="toggle-topics" aria-controls="topic-grid" aria-expanded="false" hidden></button>
+      </div>
+    </section>
+
+    <section id="collaborations" class="overview" hidden>
+      <div class="container">
+        <h2>
+          <svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor">
+            <circle cx="16" cy="16" r="14"/>
+            <path d="M4 8Q10 19 30 20M8 4Q24 8 24 29M28 5Q8 7 5 27M10 29Q18 19 29 18" fill="none" stroke="white" stroke-width="2"/>
+            <g fill="white"><circle cx="9" cy="14" r="3"/><circle cx="17" cy="8" r="2.7"/><circle cx="23" cy="19" r="3"/></g>
+          </svg>
+          <span data-i18n="collaborations">Collaborations from the last five years</span>
+        </h2>
+        <div id="collab-chart"></div>
+        <button type="button" id="explore-network" class="overview-more" data-i18n="explore"></button>
+      </div>
+      <dialog id="network-dialog" aria-labelledby="network-title">
+        <button type="button" id="close-network">×</button>
+        <h3 id="network-title"></h3>
+        <div class="collab-tools">
+          <button type="button" data-view="author" data-i18n="network"></button>
+          <button type="button" data-view="institution" data-i18n="map"></button>
+          <details id="period">
+            <summary></summary>
+            <form class="year-menu">
+              <div class="year-shortcuts">
+                <button type="button" id="all-years"></button>
+                <button type="button" id="recent-years"></button>
+              </div>
+              <label><span></span><select id="start-year"></select></label>
+              <label><span></span><select id="end-year"></select></label>
+              <button type="submit" id="apply-years"></button>
+            </form>
+          </details>
+        </div>
+        <div id="graph-tools" hidden>
+          <button type="button" id="expand-graph">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8V2h6M12 2h6v6M2 12v6h6M12 18h6v-6M2 2l6 6m4 4 6 6M18 2l-6 6m-4 4-6 6"/></svg>
+          </button>
+          <button type="button" data-layout="force">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7l8-4 4 10-9 4-3-10 12 6M12 3 7 17"/><circle cx="4" cy="7" r="2"/><circle cx="12" cy="3" r="2"/><circle cx="16" cy="13" r="2"/><circle cx="7" cy="17" r="2"/></svg>
+            <span>Force</span>
+          </button>
+          <button type="button" data-layout="circle">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2 18 10 10 18 2 10Z M2 10H18M10 2V18"/><circle cx="2" cy="10" r="1.7"/><circle cx="18" cy="10" r="1.7"/><circle cx="10" cy="2" r="1.7"/><circle cx="10" cy="18" r="1.7"/></svg>
+            <span>Circle</span>
+          </button>
+          <div class="graph-controls"></div>
+        </div>
+        <div id="author-chart"></div>
+        <div id="collab-detail"></div>
+      </dialog>
     </section>
 
     <!-- 2. 公告（置顶 / 长期重要信息，如招学生） -->
@@ -112,6 +184,6 @@
       <div id="detail-content" class="detail-content"></div>
     </div>
   </div>
-  <script src="main.js"></script>
+  <script src="main.js?v=control-1"></script>
 </body>
 </html>
