@@ -30,7 +30,7 @@
         "en": "Transportation Engineering",
         "zh": "交通运输工程"
       },
-      "share": 82.3,
+      "share": 82.2,
       "keywords": [
         "signalized-intersections"
       ],
@@ -48,7 +48,7 @@
         "en": "Transportation Engineering",
         "zh": "交通运输工程"
       },
-      "share": 67.6,
+      "share": 67.5,
       "keywords": [
         "eco-driving"
       ],
@@ -65,7 +65,7 @@
         "en": "Transportation Engineering",
         "zh": "交通运输工程"
       },
-      "share": 65.9,
+      "share": 65.8,
       "keywords": [
         "connected-and-automated-vehicles",
         "connected-and-autonomous-vehicles"
@@ -149,7 +149,7 @@
         "en": "Computer Science",
         "zh": "计算机科学"
       },
-      "share": 37.2,
+      "share": 37.3,
       "keywords": [
         "graph-autoencoder"
       ],
@@ -165,7 +165,7 @@
         "en": "Earth Sciences",
         "zh": "地球科学"
       },
-      "share": 36.6,
+      "share": 36.5,
       "keywords": [
         "2024-noto-peninsula-earthquake"
       ],
@@ -261,7 +261,7 @@
         "en": "Computer Science",
         "zh": "计算机科学"
       },
-      "share": 30.2,
+      "share": 30.1,
       "keywords": [
         "multi-agent-deep-reinforcement-learning"
       ],
@@ -358,7 +358,7 @@
         "en": "Engineering",
         "zh": "工程学"
       },
-      "share": 20.9,
+      "share": 20.8,
       "keywords": [
         "extended-kalman-filter"
       ],
@@ -374,7 +374,7 @@
         "en": "Computer Science",
         "zh": "计算机科学"
       },
-      "share": 18.2,
+      "share": 18.1,
       "keywords": [
         "transfer-learning"
       ],
@@ -422,7 +422,7 @@
         "en": "Computer Science",
         "zh": "计算机科学"
       },
-      "share": 13.1,
+      "share": 13.0,
       "keywords": [
         "domain-adaptation"
       ],
